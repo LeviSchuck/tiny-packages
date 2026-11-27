@@ -23,7 +23,7 @@ jobs:
       - name: Set up node
         uses: actions/setup-node@v7
         with:
-          node-version: '24'
+          node-version: '26'
       - name: Ensure npm >= 11.5.1 for OIDC
         # Pinned to a major that supports this Node; npm@latest can drop support for it.
         run: npm install -g npm@^11.5.1
